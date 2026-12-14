@@ -1,5 +1,2 @@
-version=5
-Version: 5
-Template: Github
-Owner: canopen-python
-Project: canopen
+version=4
+https://github.com/python-canopen/canopen/tags .*/v?(\d.*)@ARCHIVE_EXT@
