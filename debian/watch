@@ -1,2 +1,2 @@
 version=4
-https://github.com/python-canopen/canopen/tags .*/v?(\d.*)@ARCHIVE_EXT@
+https://github.com/canopen-python/canopen/tags .*/v?(\d.*)@ARCHIVE_EXT@
