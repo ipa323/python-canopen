@@ -1,0 +1,40 @@
+Source: python3-canopen
+Section: unknown
+Priority: optional
+Maintainer: unknown <ott@unknown>
+Rules-Requires-Root: no
+Build-Depends:
+ debhelper-compat (= 13),
+ dh-sequence-python3,
+ python3-setuptools,
+ python3-all,
+#Testsuite: autopkgtest-pkg-python
+Standards-Version: 4.6.2
+Homepage: <insert the upstream URL, if relevant>
+#Vcs-Browser: https://salsa.debian.org/debian/python3-canopen
+#Vcs-Git: https://salsa.debian.org/debian/python3-canopen.git
+
+Package: python3-python3-canopen
+Architecture: all
+Multi-Arch: foreign
+Depends:
+ ${python3:Depends},
+ ${misc:Depends},
+Suggests:
+ python-python3-canopen-doc,
+Description: <insert up to 60 chars description> (Python 3)
+ <Insert long description, indented with spaces.>
+ .
+ This package installs the library for Python 3.
+
+Package: python-python3-canopen-doc
+Section: doc
+Architecture: all
+Multi-Arch: foreign
+Depends:
+ ${sphinxdoc:Depends},
+ ${misc:Depends},
+Description: <insert up to 60 chars description> (common documentation)
+ <Insert long description, indented with spaces.>
+ .
+ This is the common documentation package.
